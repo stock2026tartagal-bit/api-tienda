@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:34:16.781Z",
+  "generated_at": "2026-11-30T15:34:20.117Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -625,7 +625,7 @@
     {
       "id": "03374d73",
       "model": "TRENZADA NIQUEL",
-      "price": 4000,
+      "price": 4500,
       "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
@@ -931,7 +931,7 @@
     {
       "id": "099cfd57",
       "model": "DIESEL NEGRO",
-      "price": 3500,
+      "price": 4000,
       "minor_surcharge": 2500,
       "category_id": "350015",
       "categoryName": "",
@@ -2912,24 +2912,6 @@
       ]
     },
     {
-      "id": "260f57b6",
-      "model": "sastrero finito",
-      "price": 4000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-260f57b6-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "2742b698",
       "model": "GOLPEADA O.V",
       "price": 4000,
@@ -3974,17 +3956,6 @@
       ]
     },
     {
-      "id": "3935670d",
-      "model": "SASTRERO",
-      "price": 6000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "3937cd9d",
       "model": "FAJA S/ELASTICO",
       "price": 9500,
@@ -4209,7 +4180,7 @@
     {
       "id": "3e40cc94",
       "model": "CUERO GRABADO",
-      "price": 10500,
+      "price": 12000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -4503,24 +4474,6 @@
           "size": "XL",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-3f94e948-Negro-XL"
-        }
-      ]
-    },
-    {
-      "id": "3fedda37",
-      "model": "SASTRERO",
-      "price": 6000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-3fedda37-Negro-S/T"
         }
       ]
     },
@@ -5599,7 +5552,7 @@
     {
       "id": "601d93b0",
       "model": "4 COSTURAS",
-      "price": 9500,
+      "price": 10000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -6583,7 +6536,7 @@
     {
       "id": "6f803bb5",
       "model": "TRENZADA ORO VIEJO",
-      "price": 4000,
+      "price": 4500,
       "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
@@ -7565,7 +7518,7 @@
     {
       "id": "8b7aeb56",
       "model": "HPP",
-      "price": 3500,
+      "price": 4000,
       "minor_surcharge": 2500,
       "category_id": "350015",
       "categoryName": "",
@@ -9676,7 +9629,7 @@
     {
       "id": "bff5ccb9",
       "model": "CLÁSICO MATE",
-      "price": 8500,
+      "price": 9000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -11188,7 +11141,7 @@
     {
       "id": "CO00001",
       "model": "COSTURADO",
-      "price": 5500,
+      "price": 6000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -11344,7 +11297,7 @@
     {
       "id": "CO00025",
       "model": "COSTURADO EXTRA",
-      "price": 7500,
+      "price": 8000,
       "minor_surcharge": 2000,
       "category_id": "HOMB14",
       "categoryName": "HOMBRE EXTRA LARGO",
@@ -11752,7 +11705,7 @@
     {
       "id": "CO00097",
       "model": "DESCARNE 35 NIQUEL",
-      "price": 9500,
+      "price": 10000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -12016,7 +11969,7 @@
     {
       "id": "CO00113",
       "model": "DESCARNE 40",
-      "price": 10000,
+      "price": 11000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -12220,7 +12173,7 @@
     {
       "id": "CO00114",
       "model": "DESCARNE 40 EXTRA",
-      "price": 12000,
+      "price": 13000,
       "minor_surcharge": 2000,
       "category_id": "HOMB14",
       "categoryName": "HOMBRE EXTRA LARGO",
@@ -12328,7 +12281,7 @@
     {
       "id": "CO00130",
       "model": "PERFORADO REDONDO",
-      "price": 10000,
+      "price": 11000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -12460,7 +12413,7 @@
     {
       "id": "CO00178",
       "model": "PERFORADO REMACHE",
-      "price": 11000,
+      "price": 12000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -13498,7 +13451,7 @@
     {
       "id": "d9cd6ac4",
       "model": "TRENZADA PLATA VIEJA",
-      "price": 4000,
+      "price": 4500,
       "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
@@ -14062,7 +14015,7 @@
     {
       "id": "e395d0b8",
       "model": "PERF REDONDO EXTRA",
-      "price": 12000,
+      "price": 13000,
       "minor_surcharge": 2000,
       "category_id": "HOMB14",
       "categoryName": "HOMBRE EXTRA LARGO",
@@ -14422,7 +14375,7 @@
     {
       "id": "e652ea97",
       "model": "CUERO GRABADO EXTRA LARGO",
-      "price": 10500,
+      "price": 14000,
       "minor_surcharge": 2000,
       "category_id": "HOMB14",
       "categoryName": "HOMBRE EXTRA LARGO",
@@ -15795,7 +15748,7 @@
     {
       "id": "f876c40d",
       "model": "DIESEL",
-      "price": 3500,
+      "price": 4000,
       "minor_surcharge": 2500,
       "category_id": "350015",
       "categoryName": "",
