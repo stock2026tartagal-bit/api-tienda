@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:34:17.472Z",
+  "generated_at": "2026-12-02T19:34:18.478Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -12893,7 +12893,7 @@
     {
       "id": "CO00249",
       "model": "REVERSIBLE 30",
-      "price": 14000,
+      "price": 15000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
