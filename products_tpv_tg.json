@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:34:18.981Z",
+  "generated_at": "2026-12-04T19:34:20.635Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -11537,7 +11537,7 @@
     {
       "id": "CO00073",
       "model": "PASADOR CON MARCA",
-      "price": 8500,
+      "price": 9000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
