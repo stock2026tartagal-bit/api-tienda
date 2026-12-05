@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:34:46.352Z",
+  "generated_at": "2026-12-05T15:34:16.914Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -933,8 +933,8 @@
       "model": "DIESEL NEGRO",
       "price": 4000,
       "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -7520,8 +7520,8 @@
       "model": "HPP",
       "price": 4000,
       "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -10099,8 +10099,8 @@
       "model": "OVALADA NIQUEL",
       "price": 3500,
       "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -17714,7 +17714,7 @@
       "id": "5ed94ee5",
       "model": "MEDIA TRENZA",
       "price": 4000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
