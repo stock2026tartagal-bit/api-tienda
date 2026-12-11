@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:34:17.218Z",
+  "generated_at": "2026-12-11T15:34:16.659Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -4360,7 +4360,7 @@
     {
       "id": "3f4083d3",
       "model": "COBRA DE 40",
-      "price": 3500,
+      "price": 4000,
       "minor_surcharge": 2500,
       "category_id": "350015",
       "categoryName": "",
