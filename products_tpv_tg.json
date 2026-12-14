@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:34:19.803Z",
+  "generated_at": "2026-12-14T15:34:17.581Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -835,7 +835,7 @@
     {
       "id": "079a3886",
       "model": "TACHA Y OJAL",
-      "price": 6500,
+      "price": 7000,
       "minor_surcharge": 2000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
@@ -1871,7 +1871,7 @@
     {
       "id": "1758d4de",
       "model": "CLÁSICO 30 ORO VIEJO",
-      "price": 14000,
+      "price": 13000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -4977,7 +4977,7 @@
     {
       "id": "4fbdc260",
       "model": "COSTURA EN EL MEDIO",
-      "price": 8000,
+      "price": 10000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -12725,7 +12725,7 @@
     {
       "id": "CO00233",
       "model": "CLASICO 30 NIQUEL",
-      "price": 14000,
+      "price": 13000,
       "minor_surcharge": 2000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
@@ -14232,7 +14232,7 @@
       "id": "e6291975",
       "model": "GUCCI",
       "price": 3500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
