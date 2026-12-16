@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:34:18.613Z",
+  "generated_at": "2026-12-16T15:34:18.419Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -18935,6 +18935,126 @@
           "size": "150",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-0fc7c84e-Negro-150"
+        }
+      ]
+    },
+    {
+      "id": "ec475131",
+      "model": "CUERO ENGRASADO 35",
+      "price": 15000,
+      "minor_surcharge": 3000,
+      "category_id": "CINT02",
+      "categoryName": "CINTURON DE HOMBRE",
+      "gender": "Hombre",
+      "store_id": "DSC-02",
+      "variations": [
+        {
+          "color": "Marron",
+          "size": "85",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-85"
+        },
+        {
+          "color": "Marron",
+          "size": "90",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-90"
+        },
+        {
+          "color": "Marron",
+          "size": "95",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-95"
+        },
+        {
+          "color": "Marron",
+          "size": "100",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-100"
+        },
+        {
+          "color": "Marron",
+          "size": "105",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-105"
+        },
+        {
+          "color": "Marron",
+          "size": "110",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-110"
+        },
+        {
+          "color": "Marron",
+          "size": "115",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-115"
+        },
+        {
+          "color": "Marron",
+          "size": "120",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-ec475131-Marron-120"
+        }
+      ]
+    },
+    {
+      "id": "84d61552",
+      "model": "CUERO FLEX VESTIR",
+      "price": 12000,
+      "minor_surcharge": 2000,
+      "category_id": "CINT02",
+      "categoryName": "CINTURON DE HOMBRE",
+      "gender": "Hombre",
+      "store_id": "DSC-02",
+      "variations": [
+        {
+          "color": "Negro",
+          "size": "85",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-85"
+        },
+        {
+          "color": "Negro",
+          "size": "90",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-90"
+        },
+        {
+          "color": "Negro",
+          "size": "95",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-95"
+        },
+        {
+          "color": "Negro",
+          "size": "100",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-100"
+        },
+        {
+          "color": "Negro",
+          "size": "105",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-105"
+        },
+        {
+          "color": "Negro",
+          "size": "110",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-110"
+        },
+        {
+          "color": "Negro",
+          "size": "115",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-115"
+        },
+        {
+          "color": "Negro",
+          "size": "120",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-84d61552-Negro-120"
         }
       ]
     }
