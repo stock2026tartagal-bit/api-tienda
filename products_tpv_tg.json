@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:35:02.444Z",
+  "generated_at": "2026-12-23T15:34:21.342Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -848,9 +848,9 @@
       "id": "0889cd3c",
       "model": "MARIPOSA  NIQUEL EXTRA",
       "price": 8000,
-      "minor_surcharge": 2000,
-      "category_id": "MUJE13",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -11081,8 +11081,8 @@
     {
       "id": "cea27b11",
       "model": "DORADA DE 20",
-      "price": 2600,
-      "minor_surcharge": 2400,
+      "price": 2800,
+      "minor_surcharge": 3000,
       "category_id": "CINT06",
       "categoryName": "CINTURON DE NIÑA",
       "gender": "Infantil",
