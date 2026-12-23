@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:32:12.835Z",
+  "generated_at": "2026-12-23T11:35:02.444Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -686,7 +686,7 @@
       "id": "04e5d413",
       "model": "FAJA STRASS",
       "price": 13500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
