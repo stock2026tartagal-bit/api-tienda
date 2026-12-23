@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:34:21.342Z",
+  "generated_at": "2026-12-23T19:34:17.499Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -488,7 +488,7 @@
       "id": "012d53d9",
       "model": "BILLE DE TELA GRANDE ESTAM",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -1027,7 +1027,7 @@
       "id": "0d80d23b",
       "model": "RIÑO CHICA LISA",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3500,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -1291,7 +1291,7 @@
       "id": "0e2eb4cd",
       "model": "DOBLE HEB OXIDO",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -1327,9 +1327,9 @@
       "id": "0e441cc1",
       "model": "GOLPEADA",
       "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -1471,7 +1471,7 @@
       "id": "0eff7ab6",
       "model": "ROLO OJALILLO",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -1531,7 +1531,7 @@
       "id": "104327d4",
       "model": "MEDIALUNA",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -1588,90 +1588,12 @@
       ]
     },
     {
-      "id": "10aaa36a",
-      "model": "SHELL CHAROL",
-      "price": 3200,
-      "minor_surcharge": 2300,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Celeste",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-10aaa36a-Celeste-S/T"
-        }
-      ]
-    },
-    {
-      "id": "1172a666",
-      "model": "GORROS",
-      "price": 4000,
-      "minor_surcharge": 2000,
-      "category_id": "MOCH08",
-      "categoryName": "MOCHILAS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Beige-S/T"
-        },
-        {
-          "color": "Blanco",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Blanco-S/T"
-        },
-        {
-          "color": "Celeste",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Celeste-S/T"
-        },
-        {
-          "color": "Gris claro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Gris claro-S/T"
-        },
-        {
-          "color": "Gris",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Gris-S/T"
-        },
-        {
-          "color": "Marron",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Marron-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Negro-S/T"
-        },
-        {
-          "color": "Rosa",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1172a666-Rosa-S/T"
-        }
-      ]
-    },
-    {
       "id": "1185e8a2",
       "model": "TEJANA 40 GAMUZA EXTRA",
       "price": 8500,
-      "minor_surcharge": 2000,
-      "category_id": "MUJE13",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -1724,17 +1646,6 @@
           "variation_id": "DSC-02-1185e8a2-Negro-3XL"
         }
       ]
-    },
-    {
-      "id": "11956d08",
-      "model": "FINITO",
-      "price": 4000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
     },
     {
       "id": "11f8b701",
@@ -1956,7 +1867,7 @@
       "id": "18c92705",
       "model": "CLASICA OJALILLO",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 8000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2016,9 +1927,9 @@
       "id": "1982fcdb",
       "model": "HPP EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
-      "category_id": "MUJE13",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -2064,7 +1975,7 @@
       "id": "1984a5b3",
       "model": "DOBLE CORAZON",
       "price": 3000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2124,7 +2035,7 @@
       "id": "1a29e5f3",
       "model": "CINTO BROCHE",
       "price": 3500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2181,49 +2092,13 @@
       ]
     },
     {
-      "id": "1aad6739",
-      "model": "FAJA CIRCULO CHAPON",
-      "price": 12000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "17",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1aad6739-Blanco-17"
-        },
-        {
-          "color": "Blanco",
-          "size": "19",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1aad6739-Blanco-19"
-        },
-        {
-          "color": "Negro",
-          "size": "17",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1aad6739-Negro-17"
-        },
-        {
-          "color": "Negro",
-          "size": "19",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-1aad6739-Negro-19"
-        }
-      ]
-    },
-    {
       "id": "1b055802",
       "model": "OJAL NIQUEL",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
-      "gender": "Unisex",
+      "gender": "Hombre",
       "store_id": "DSC-02",
       "variations": [
         {
@@ -2280,7 +2155,7 @@
       "id": "1bade6ef",
       "model": "CHAPON FLOR PUNTEADA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2571,21 +2446,10 @@
       ]
     },
     {
-      "id": "1febe443",
-      "model": "HPP CALADA",
-      "price": 3200,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "2006d1e7",
       "model": "CHAPON 3 CORA NIQ.",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2618,118 +2482,10 @@
       ]
     },
     {
-      "id": "2074b29e",
-      "model": "HPP ORO VIEJO",
-      "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Beige-L"
-        },
-        {
-          "color": "Beige",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Beige-M"
-        },
-        {
-          "color": "Beige",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Beige-S"
-        },
-        {
-          "color": "Beige",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Beige-XL"
-        },
-        {
-          "color": "Marron",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Marron-L"
-        },
-        {
-          "color": "Marron",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Marron-M"
-        },
-        {
-          "color": "Marron",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Marron-S"
-        },
-        {
-          "color": "Marron",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Marron-XL"
-        },
-        {
-          "color": "Negro",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Negro-L"
-        },
-        {
-          "color": "Negro",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Negro-M"
-        },
-        {
-          "color": "Negro",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Negro-S"
-        },
-        {
-          "color": "Negro",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-Negro-XL"
-        },
-        {
-          "color": "SUELA",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-SUELA-L"
-        },
-        {
-          "color": "SUELA",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-SUELA-M"
-        },
-        {
-          "color": "SUELA",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-SUELA-S"
-        },
-        {
-          "color": "SUELA",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-2074b29e-SUELA-XL"
-        }
-      ]
-    },
-    {
       "id": "2141c1d6",
       "model": "HEB DOBLE 35",
-      "price": 5000,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2753,7 +2509,7 @@
       "id": "21564f47",
       "model": "FAJA CIRCULAR NIQUEL EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -2806,24 +2562,6 @@
           "size": "23",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-21564f47-SUELA-23"
-        }
-      ]
-    },
-    {
-      "id": "215a6017",
-      "model": "FAJA RIGIDA",
-      "price": 7500,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-215a6017-Negro-S/T"
         }
       ]
     },
@@ -2891,7 +2629,7 @@
       "id": "2742b698",
       "model": "GOLPEADA O.V",
       "price": 4000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -2927,7 +2665,7 @@
       "id": "27b03343",
       "model": "RIÑO GRANDE",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -3143,7 +2881,7 @@
       "id": "29acd861",
       "model": "HEBILLA CON STRASS",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
       "gender": "Mujer",
@@ -3161,7 +2899,7 @@
       "id": "2a263584",
       "model": "MATE NIÑO",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -3292,8 +3030,8 @@
     {
       "id": "2b0bdd9d",
       "model": "CORAZON EXTRA",
-      "price": 5500,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -3353,7 +3091,7 @@
       "id": "2d5ff04c",
       "model": "RIÑO CHICA ESTAMP",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -3442,10 +3180,10 @@
     {
       "id": "2de7d6d0",
       "model": "DSC NEGRA",
-      "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "price": 4000,
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -3502,8 +3240,8 @@
     {
       "id": "2ec7e339",
       "model": "CORAZON CAD.",
-      "price": 3000,
-      "minor_surcharge": 2000,
+      "price": 3500,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -3563,7 +3301,7 @@
       "id": "2f1ae7b1",
       "model": "CLASICA 25 NIQ. EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -3713,7 +3451,7 @@
       "id": "36030008",
       "model": "RIÑO TUBO",
       "price": 3500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -3761,7 +3499,7 @@
       "id": "36b5b672",
       "model": "GAMUZA PATRIO P.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -3866,34 +3604,10 @@
       ]
     },
     {
-      "id": "372a4b41",
-      "model": "PAÑUELO 90X90",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-372a4b41-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-372a4b41-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "38bedd7a",
       "model": "HEB DOBLE 40",
-      "price": 5000,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -3914,58 +3628,10 @@
       ]
     },
     {
-      "id": "38daee53",
-      "model": "FAJA FINA",
-      "price": 9500,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-38daee53-Negro-S/T"
-        }
-      ]
-    },
-    {
-      "id": "3937cd9d",
-      "model": "FAJA S/ELASTICO",
-      "price": 9500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Esmeralda",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-3937cd9d-Esmeralda-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-3937cd9d-Negro-S/T"
-        },
-        {
-          "color": "SUELA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-3937cd9d-SUELA-S/T"
-        }
-      ]
-    },
-    {
       "id": "3a6ff211",
       "model": "GAMUZA PATRIO NIQ",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4073,7 +3739,7 @@
       "id": "3b46b7ea",
       "model": "CHAPON GAMUZADO TACHA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4097,7 +3763,7 @@
       "id": "3d0f980b",
       "model": "HP CUADRADA O.V",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4265,7 +3931,7 @@
       "id": "3e6f65c8",
       "model": "CUADRADA O.V EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4289,7 +3955,7 @@
       "id": "3f065f99",
       "model": "FAJA CIRCULAR GAMUZA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -4337,9 +4003,9 @@
       "id": "3f4083d3",
       "model": "COBRA DE 40",
       "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -4397,9 +4063,9 @@
       "id": "3f94e948",
       "model": "DSC NIQUEL",
       "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3500,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -4457,7 +4123,7 @@
       "id": "402564de",
       "model": "OJALON 30 GAMUZA O.V",
       "price": 5500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4565,7 +4231,7 @@
       "id": "40c17ba9",
       "model": "BRILLITOS NENA",
       "price": 2500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT06",
       "categoryName": "CINTURON DE NIÑA",
       "gender": "Juvenil",
@@ -4583,7 +4249,7 @@
       "id": "42a101fb",
       "model": "MORRAL CHICO",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -4646,21 +4312,10 @@
       ]
     },
     {
-      "id": "43b4638b",
-      "model": "HPP GLITTER",
-      "price": 3000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT06",
-      "categoryName": "CINTURON DE NIÑA",
-      "gender": "Infantil",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "4980d9b0",
       "model": "FAJA CIRCULO ESPEJO",
       "price": 12000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -4684,7 +4339,7 @@
       "id": "4c06deef",
       "model": "MOCHI ABACO",
       "price": 16000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -4714,7 +4369,7 @@
       "id": "4c75877b",
       "model": "RIÑO LOOPO ESTAMP",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -4759,34 +4414,10 @@
       ]
     },
     {
-      "id": "4e584bc3",
-      "model": "BUFANDA ESCOSESA",
-      "price": 14500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "COMBINADA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-4e584bc3-COMBINADA-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-4e584bc3-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "4edb760d",
       "model": "BUEY GAMUZA P.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -4870,10 +4501,10 @@
       "id": "4f56c69f",
       "model": "OJAL NEGRO",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT02",
       "categoryName": "CINTURON DE HOMBRE",
-      "gender": "Unisex",
+      "gender": "Hombre",
       "store_id": "DSC-02",
       "variations": [
         {
@@ -5061,8 +4692,8 @@
     {
       "id": "51fd7f0e",
       "model": "REYNA",
-      "price": 3000,
-      "minor_surcharge": 2000,
+      "price": 3500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5146,7 +4777,7 @@
       "id": "529791cb",
       "model": "MINI MICHILA PUFFER",
       "price": 13000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Mujer",
@@ -5200,7 +4831,7 @@
       "id": "53d5e10c",
       "model": "MOCHILA ESTAMPADA",
       "price": 11500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -5253,30 +4884,6 @@
           "size": "S/T",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-53d5e10c-TIGRE-S/T"
-        }
-      ]
-    },
-    {
-      "id": "560967dd",
-      "model": "FAJA CIRCULO CHAPON EXTRA",
-      "price": 14000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "21",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-560967dd-Negro-21"
-        },
-        {
-          "color": "Negro",
-          "size": "23",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-560967dd-Negro-23"
         }
       ]
     },
@@ -5338,9 +4945,9 @@
       "id": "581ce076",
       "model": "CLASICA 25 BRONCE",
       "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3500,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -5385,7 +4992,7 @@
       "id": "5cf74bd0",
       "model": "TRENZADA O.V EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5421,7 +5028,7 @@
       "id": "5d8ed381",
       "model": "CHAPON FLOR PUNTEADA P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5589,7 +5196,7 @@
       "id": "6028b6f4",
       "model": "CHAPON CUADRADA BOLITA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5697,7 +5304,7 @@
       "id": "605f96ec",
       "model": "SHELL DE 35",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5732,8 +5339,8 @@
     {
       "id": "615fff05",
       "model": "SHELL 40 EXTRA",
-      "price": 5000,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -5757,7 +5364,7 @@
       "id": "61fcbbe4",
       "model": "RIÑO GRANDE ESTAMP",
       "price": 5500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -5820,46 +5427,10 @@
       ]
     },
     {
-      "id": "62753114",
-      "model": "TRENZADA P.V GAMUZA EXTRA",
-      "price": 7000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-62753114-Beige-2XL"
-        },
-        {
-          "color": "Beige",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-62753114-Beige-3XL"
-        },
-        {
-          "color": "Negro",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-62753114-Negro-2XL"
-        },
-        {
-          "color": "Negro",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-62753114-Negro-3XL"
-        }
-      ]
-    },
-    {
       "id": "63e54f91",
       "model": "MATERA",
       "price": 17000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -5895,7 +5466,7 @@
       "id": "644bf960",
       "model": "BILLE DE TELA CHICA ESTAMPADA",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -5913,7 +5484,7 @@
       "id": "66d88db1",
       "model": "FAJA ELASTICA",
       "price": 10500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -6096,78 +5667,6 @@
       ]
     },
     {
-      "id": "685fcb15",
-      "model": "FAJA CIRCULO PRINT",
-      "price": 8000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "17",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-685fcb15-ANIMAL PRINT-17"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "19",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-685fcb15-ANIMAL PRINT-19"
-        }
-      ]
-    },
-    {
-      "id": "68aaeeae",
-      "model": "HPP ORO VIEJO EXTRA",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Marron",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-Marron-2XL"
-        },
-        {
-          "color": "Marron",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-Marron-3XL"
-        },
-        {
-          "color": "Negro",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-Negro-2XL"
-        },
-        {
-          "color": "Negro",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-Negro-3XL"
-        },
-        {
-          "color": "SUELA",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-SUELA-2XL"
-        },
-        {
-          "color": "SUELA",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-68aaeeae-SUELA-3XL"
-        }
-      ]
-    },
-    {
       "id": "68ca48fd",
       "model": "PERLITA",
       "price": 2800,
@@ -6219,7 +5718,7 @@
       "id": "691fb022",
       "model": "ESCOLAR SIMIL CUERO",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -6321,7 +5820,7 @@
       "id": "6985608b",
       "model": "HEB PINTADA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -6345,7 +5844,7 @@
       "id": "6a61829a",
       "model": "CUADRADA NIQUEL EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -6366,70 +5865,10 @@
       ]
     },
     {
-      "id": "6a9dc922",
-      "model": "GORRO",
-      "price": 7000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6a9dc922-Blanco-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6a9dc922-Negro-S/T"
-        },
-        {
-          "color": "Rojo",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6a9dc922-Rojo-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6a9dc922-VARIADO-S/T"
-        },
-        {
-          "color": "Verde",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6a9dc922-Verde-S/T"
-        }
-      ]
-    },
-    {
-      "id": "6ab0e903",
-      "model": "FINITO",
-      "price": 4000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6ab0e903-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "6c213a76",
       "model": "HEB PINTADA",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -6482,30 +5921,6 @@
           "size": "XL",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-6c213a76-Negro-XL"
-        }
-      ]
-    },
-    {
-      "id": "6f217372",
-      "model": "FAJA ELASTICO CHAPON",
-      "price": 12000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6f217372-Negro-S/T"
-        },
-        {
-          "color": "SUELA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-6f217372-SUELA-S/T"
         }
       ]
     },
@@ -6624,47 +6039,12 @@
       ]
     },
     {
-      "id": "7080fea9",
-      "model": "HPP 25 MUJER",
-      "price": 3000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
-      "id": "70ecdbe3",
-      "model": "ANCHO",
-      "price": 8500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-70ecdbe3-Blanco-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-70ecdbe3-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "76fc1393",
       "model": "CLASICA 25 NIQUEL",
       "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3500,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -6698,7 +6078,7 @@
       "id": "787bef60",
       "model": "MARIPOSA NIQUEL",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -6758,10 +6138,10 @@
       "id": "79bd3612",
       "model": "BRILLITOS",
       "price": 3500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
-      "gender": "Infantil",
+      "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
         {
@@ -6774,12 +6154,12 @@
     },
     {
       "id": "7d085000",
-      "model": "CHAPON CABALLON",
+      "model": "CHAPON CABALLO",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
-      "gender": "Unisex",
+      "gender": "Hombre",
       "store_id": "DSC-02",
       "variations": [
         {
@@ -6860,7 +6240,7 @@
       "id": "8181afee",
       "model": "CHAPON FLOREADO BOLITA P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -6965,82 +6345,10 @@
       ]
     },
     {
-      "id": "83fbfbac",
-      "model": "BUFANDA POMPON",
-      "price": 10500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Beige-S/T"
-        },
-        {
-          "color": "Blanco",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Blanco-S/T"
-        },
-        {
-          "color": "Celeste",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Celeste-S/T"
-        },
-        {
-          "color": "Esmeralda",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Esmeralda-S/T"
-        },
-        {
-          "color": "Gris claro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Gris claro-S/T"
-        },
-        {
-          "color": "LISO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-LISO-S/T"
-        },
-        {
-          "color": "Marron",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Marron-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Negro-S/T"
-        },
-        {
-          "color": "Turquesa Claro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-Turquesa Claro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-83fbfbac-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "8689bc1c",
       "model": "ELASTICO",
       "price": 2600,
-      "minor_surcharge": 1900,
+      "minor_surcharge": 2400,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -7058,7 +6366,7 @@
       "id": "874744d8",
       "model": "MOCHILA LISA",
       "price": 10500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -7262,7 +6570,7 @@
       "id": "880d4b1c",
       "model": "CHAPON PATRIO  P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7369,8 +6677,8 @@
     {
       "id": "885f33a5",
       "model": "CUADRADA 30 EXTRA",
-      "price": 5500,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7394,7 +6702,7 @@
       "id": "893dd8d7",
       "model": "ROLITO NIQUEL",
       "price": 3000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT06",
       "categoryName": "CINTURON DE NIÑA",
       "gender": "Infantil",
@@ -7424,7 +6732,7 @@
       "id": "89878896",
       "model": "CHAPON ESPIRAL GAMUZA",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7481,21 +6789,10 @@
       ]
     },
     {
-      "id": "8a03231e",
-      "model": "HPP GLITTER",
-      "price": 3000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "8b7aeb56",
       "model": "HPP",
       "price": 4000,
-      "minor_surcharge": 2500,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7603,7 +6900,7 @@
       "id": "8c094b07",
       "model": "ROLO OJAL EXTRA",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7638,8 +6935,8 @@
     {
       "id": "8d19b219",
       "model": "DORADA 20 MUJER",
-      "price": 3000,
-      "minor_surcharge": 2000,
+      "price": 3500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7672,28 +6969,10 @@
       ]
     },
     {
-      "id": "8e591a0c",
-      "model": "BUFANDA NUBE",
-      "price": 9500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "COMBINADA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-8e591a0c-COMBINADA-S/T"
-        }
-      ]
-    },
-    {
       "id": "8e9bf81a",
       "model": "TRENZADA PLATA V EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7728,8 +7007,8 @@
     {
       "id": "8ee76fea",
       "model": "CORAZON",
-      "price": 3000,
-      "minor_surcharge": 2000,
+      "price": 3500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7762,21 +7041,10 @@
       ]
     },
     {
-      "id": "8f66ff67",
-      "model": "HPP BRILLOSO",
-      "price": 3000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "90606a87",
       "model": "CHAPON 35 O.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7812,7 +7080,7 @@
       "id": "912c46a2",
       "model": "HERRADURA DORADA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7834,9 +7102,9 @@
     },
     {
       "id": "91bf2e4b",
-      "model": "HPP OJAL EXTRA",
-      "price": 8500,
-      "minor_surcharge": 2000,
+      "model": "HPP OJALILLO EXTRA",
+      "price": 9000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7872,7 +7140,7 @@
       "id": "920520be",
       "model": "TRENZADA NIQUEL EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -7917,76 +7185,10 @@
       ]
     },
     {
-      "id": "93b9e42d",
-      "model": "HPP PRINT",
-      "price": 4500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-93b9e42d-ANIMAL PRINT-L"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-93b9e42d-ANIMAL PRINT-M"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-93b9e42d-ANIMAL PRINT-S"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-93b9e42d-ANIMAL PRINT-XL"
-        }
-      ]
-    },
-    {
-      "id": "96578fb0",
-      "model": "BUFANDA RAYADA",
-      "price": 5000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "COMBINADA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-96578fb0-COMBINADA-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-96578fb0-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-96578fb0-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "97310151",
       "model": "CHAPON GAMUZADO LISO",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8007,28 +7209,10 @@
       ]
     },
     {
-      "id": "98630e0e",
-      "model": "CIRCULO STRASS",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-98630e0e-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "98f0b3ca",
       "model": "FAJA OJALON",
       "price": 11000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -8052,7 +7236,7 @@
       "id": "9b1e6646",
       "model": "CUERO CROCO",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8091,28 +7275,10 @@
       ]
     },
     {
-      "id": "9d2b747e",
-      "model": "FAJA TACHAS",
-      "price": 15000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-9d2b747e-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "9d3de0e9",
       "model": "FAJA CIRCULO CHICO IMPORTADA",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -8157,28 +7323,10 @@
       ]
     },
     {
-      "id": "9f50c6a7",
-      "model": "BUFANDA ANIMAL",
-      "price": 11500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-9f50c6a7-ANIMAL PRINT-S/T"
-        }
-      ]
-    },
-    {
       "id": "a027aa09",
       "model": "HPP DOBLE HEBILLA",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8214,7 +7362,7 @@
       "id": "a18464da",
       "model": "OJALON 30",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8274,7 +7422,7 @@
       "id": "a23f015f",
       "model": "MINI MOCHI PU",
       "price": 14000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -8292,7 +7440,7 @@
       "id": "a2564966",
       "model": "GAMUZA PATRIO O.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8400,7 +7548,7 @@
       "id": "a27b736e",
       "model": "FAJA CIRCULAR O.V EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -8429,30 +7577,6 @@
           "size": "23",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-a27b736e-Negro-23"
-        }
-      ]
-    },
-    {
-      "id": "a2eab0bd",
-      "model": "CEBRA CUADRADA",
-      "price": 4500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-a2eab0bd-Negro-2XL"
-        },
-        {
-          "color": "Negro",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-a2eab0bd-Negro-3XL"
         }
       ]
     },
@@ -8508,7 +7632,7 @@
       "id": "a42e4846",
       "model": "SHELL 35 EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8532,7 +7656,7 @@
       "id": "a4f316ae",
       "model": "CIRCULO REMACHE GAMUZA NIQUEL",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8568,7 +7692,7 @@
       "id": "a7e660e5",
       "model": "COBRA 30 EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8664,7 +7788,7 @@
       "id": "a8487c98",
       "model": "BOLSO",
       "price": 15000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -8730,7 +7854,7 @@
       "id": "a881409b",
       "model": "CHAPON CUADRADA BOLITA P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -8835,58 +7959,10 @@
       ]
     },
     {
-      "id": "aa8e4a75",
-      "model": "CRUDO",
-      "price": 3500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT05",
-      "categoryName": "CINTURON DE NIÑO",
-      "gender": "Infantil",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "55",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-55"
-        },
-        {
-          "color": "Beige",
-          "size": "60",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-60"
-        },
-        {
-          "color": "Beige",
-          "size": "65",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-65"
-        },
-        {
-          "color": "Beige",
-          "size": "70",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-70"
-        },
-        {
-          "color": "Beige",
-          "size": "75",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-75"
-        },
-        {
-          "color": "Beige",
-          "size": "80",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-aa8e4a75-Beige-80"
-        }
-      ]
-    },
-    {
       "id": "abae3ad0",
       "model": "MORRAL INDEPENDENT",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -8982,7 +8058,7 @@
       "id": "ae45ab6e",
       "model": "MARIPOSA STRASS",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
       "gender": "Mujer",
@@ -8997,40 +8073,10 @@
       ]
     },
     {
-      "id": "af2e8462",
-      "model": "STRASS",
-      "price": 2500,
-      "minor_surcharge": 1500,
-      "category_id": "CINT06",
-      "categoryName": "CINTURON DE NIÑA",
-      "gender": "Infantil",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "55/60",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-af2e8462-Blanco-55/60"
-        },
-        {
-          "color": "Blanco",
-          "size": "65/70",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-af2e8462-Blanco-65/70"
-        },
-        {
-          "color": "Blanco",
-          "size": "75/80",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-af2e8462-Blanco-75/80"
-        }
-      ]
-    },
-    {
       "id": "b3da59f9",
       "model": "COBRA 40 EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9054,7 +8100,7 @@
       "id": "b8fff7e6",
       "model": "CIRCULO REMACHE",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9155,42 +8201,6 @@
           "size": "XL",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-b8fff7e6-Negro-XL"
-        }
-      ]
-    },
-    {
-      "id": "b9b763f9",
-      "model": "HERRADURA PRINT",
-      "price": 5000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b9b763f9-ANIMAL PRINT-L"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b9b763f9-ANIMAL PRINT-M"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b9b763f9-ANIMAL PRINT-S"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b9b763f9-ANIMAL PRINT-XL"
         }
       ]
     },
@@ -9305,10 +8315,10 @@
     {
       "id": "bb8466ed",
       "model": "COBRA DE 30",
-      "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "price": 4000,
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -9342,7 +8352,7 @@
       "id": "bbea7131",
       "model": "MARIPOSA ORO VIEJO",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9402,7 +8412,7 @@
       "id": "bd34b5a1",
       "model": "HERRADURA DORADA",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9438,7 +8448,7 @@
       "id": "be2288b6",
       "model": "CLASICA 25 ORO EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9462,7 +8472,7 @@
       "id": "be2d230a",
       "model": "ESCOLAR CUERO",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -9714,7 +8724,7 @@
       "id": "c1724013",
       "model": "MORRAL GRANDE",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -9756,7 +8766,7 @@
       "id": "c1841bdc",
       "model": "LABRADA DE 35",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -9792,7 +8802,7 @@
       "id": "c268f824",
       "model": "RIÑO 1 BOLSILLO",
       "price": 4000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -9921,70 +8931,10 @@
       ]
     },
     {
-      "id": "c26ca86b",
-      "model": "HP LABRADA",
-      "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Blanco-L"
-        },
-        {
-          "color": "Blanco",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Blanco-M"
-        },
-        {
-          "color": "Blanco",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Blanco-S"
-        },
-        {
-          "color": "Blanco",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Blanco-XL"
-        },
-        {
-          "color": "Negro",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Negro-L"
-        },
-        {
-          "color": "Negro",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Negro-M"
-        },
-        {
-          "color": "Negro",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Negro-S"
-        },
-        {
-          "color": "Negro",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c26ca86b-Negro-XL"
-        }
-      ]
-    },
-    {
       "id": "c270df53",
       "model": "TRENZADA PRINT EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10008,7 +8958,7 @@
       "id": "c41cdb4d",
       "model": "DOBLE HEBILLA EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10032,7 +8982,7 @@
       "id": "c4ba3935",
       "model": "MINI ESTAMPADA",
       "price": 10000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -10074,7 +9024,7 @@
       "id": "c6326b28",
       "model": "OVALADA NIQUEL",
       "price": 3500,
-      "minor_surcharge": 2500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10107,70 +9057,10 @@
       ]
     },
     {
-      "id": "c70a3ef0",
-      "model": "TRENZADA GAMUZA P.V",
-      "price": 5000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Beige",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Beige-L"
-        },
-        {
-          "color": "Beige",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Beige-M"
-        },
-        {
-          "color": "Beige",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Beige-S"
-        },
-        {
-          "color": "Beige",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Beige-XL"
-        },
-        {
-          "color": "Negro",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Negro-L"
-        },
-        {
-          "color": "Negro",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Negro-M"
-        },
-        {
-          "color": "Negro",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Negro-S"
-        },
-        {
-          "color": "Negro",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c70a3ef0-Negro-XL"
-        }
-      ]
-    },
-    {
       "id": "c92d3c05",
       "model": "BILLE DE TELA CHICA LISA",
       "price": 4000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -10188,7 +9078,7 @@
       "id": "c965351e",
       "model": "MARIPOSA O.V EXTRA",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10272,7 +9162,7 @@
       "id": "ca6f10b6",
       "model": "FAJA CIRCULAR NIQUEL",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -10343,8 +9233,8 @@
     {
       "id": "ca7b166f",
       "model": "ROLITO DE 30",
-      "price": 3000,
-      "minor_surcharge": 2000,
+      "price": 3500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10404,7 +9294,7 @@
       "id": "caaefec8",
       "model": "FAJA CIRCULO CHAPON IMPORTADA NIQ",
       "price": 12000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -10452,7 +9342,7 @@
       "id": "cae79e47",
       "model": "HPP OJALILLO",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10512,7 +9402,7 @@
       "id": "cb02232a",
       "model": "CHAPON CALADO O.V 35",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10668,7 +9558,7 @@
       "id": "cb85ce5f",
       "model": "BUEY O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10782,7 +9672,7 @@
       "id": "cc247d73",
       "model": "FAJA CIRCULAR GAMUZA EXTRA",
       "price": 10500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -10827,94 +9717,10 @@
       ]
     },
     {
-      "id": "cc36f670",
-      "model": "PITON ANCHO",
-      "price": 7500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT02",
-      "categoryName": "CINTURON DE HOMBRE",
-      "gender": "Hombre",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Blanco",
-          "size": "105/110",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Blanco-105/110"
-        },
-        {
-          "color": "Blanco",
-          "size": "115/120",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Blanco-115/120"
-        },
-        {
-          "color": "Blanco",
-          "size": "85/90",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Blanco-85/90"
-        },
-        {
-          "color": "Blanco",
-          "size": "95/100",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Blanco-95/100"
-        },
-        {
-          "color": "Negro",
-          "size": "105/110",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Negro-105/110"
-        },
-        {
-          "color": "Negro",
-          "size": "115/120",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Negro-115/120"
-        },
-        {
-          "color": "Negro",
-          "size": "85/90",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Negro-85/90"
-        },
-        {
-          "color": "Negro",
-          "size": "95/100",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-Negro-95/100"
-        },
-        {
-          "color": "SUELA",
-          "size": "105/110",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-SUELA-105/110"
-        },
-        {
-          "color": "SUELA",
-          "size": "115/120",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-SUELA-115/120"
-        },
-        {
-          "color": "SUELA",
-          "size": "85/90",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-SUELA-85/90"
-        },
-        {
-          "color": "SUELA",
-          "size": "95/100",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cc36f670-SUELA-95/100"
-        }
-      ]
-    },
-    {
       "id": "ccad5ced",
       "model": "HPP OXIDO",
       "price": 4000,
-      "minor_surcharge": 2500,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10950,7 +9756,7 @@
       "id": "cd5d07a2",
       "model": "LABRADA 35 EXTRA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -10971,58 +9777,10 @@
       ]
     },
     {
-      "id": "cd6a5a3a",
-      "model": "FAJA ESTAMPADA/LISA",
-      "price": 8500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-ANIMAL PRINT-S/T"
-        },
-        {
-          "color": "Beige",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-Beige-S/T"
-        },
-        {
-          "color": "Bordo",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-Bordo-S/T"
-        },
-        {
-          "color": "Marron",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-Marron-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-Negro-S/T"
-        },
-        {
-          "color": "SUELA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-cd6a5a3a-SUELA-S/T"
-        }
-      ]
-    },
-    {
       "id": "ce0f45c1",
       "model": "CIRCULO REMACHE OV GAMUZA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -12870,9 +11628,9 @@
       "id": "d08fd678",
       "model": "DORADA DE 30",
       "price": 3500,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -12906,7 +11664,7 @@
       "id": "d3942afa",
       "model": "BUEY NIQUEL",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -12963,28 +11721,10 @@
       ]
     },
     {
-      "id": "d3d2b557",
-      "model": "FAJA/CARTERA",
-      "price": 9000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d3d2b557-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "d3ed10da",
       "model": "MEDIALUNA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13020,7 +11760,7 @@
       "id": "d41bb006",
       "model": "PERFORADITO",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -13170,7 +11910,7 @@
       "id": "d5f88d6b",
       "model": "OJALON 30 GAMUZA NIQUEL",
       "price": 5500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13275,76 +12015,10 @@
       ]
     },
     {
-      "id": "d730b2de",
-      "model": "FAJA OVALO DIJE",
-      "price": 12000,
-      "minor_surcharge": 2000,
-      "category_id": "FAJA04",
-      "categoryName": "FAJA DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d730b2de-Negro-S/T"
-        },
-        {
-          "color": "Rojo",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d730b2de-Rojo-S/T"
-        },
-        {
-          "color": "SUELA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d730b2de-SUELA-S/T"
-        }
-      ]
-    },
-    {
-      "id": "d77df37e",
-      "model": "DIESEL TRENZADO",
-      "price": 3000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d77df37e-Negro-L"
-        },
-        {
-          "color": "Negro",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d77df37e-Negro-M"
-        },
-        {
-          "color": "Negro",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d77df37e-Negro-S"
-        },
-        {
-          "color": "Negro",
-          "size": "XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d77df37e-Negro-XL"
-        }
-      ]
-    },
-    {
       "id": "d830ddc6",
       "model": "CADENA C/FORMAS",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
       "gender": "Mujer",
@@ -13470,7 +12144,7 @@
       "id": "dc246d6b",
       "model": "RIÑO 3 BOLSILLOS",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -13590,7 +12264,7 @@
       "id": "dc53eeeb",
       "model": "FAJA CIRCULO CHAPON IMPORTADA O.V",
       "price": 12000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -13638,7 +12312,7 @@
       "id": "ddc2f146",
       "model": "LABRADA DE 35 GAMUZA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13698,7 +12372,7 @@
       "id": "de82ff7d",
       "model": "GOLPEADA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13734,7 +12408,7 @@
       "id": "dfa89859",
       "model": "YUTE",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "IMPO09",
       "categoryName": "IMPORTADOS",
       "gender": "Mujer",
@@ -13752,7 +12426,7 @@
       "id": "e0ced1c9",
       "model": "HERRADURA",
       "price": 4000,
-      "minor_surcharge": 2500,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13812,7 +12486,7 @@
       "id": "e1825b9a",
       "model": "BUEY GAMUZA O.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -13869,34 +12543,10 @@
       ]
     },
     {
-      "id": "e184d82c",
-      "model": "CROCO EXTRA",
-      "price": 8500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-e184d82c-Negro-2XL"
-        },
-        {
-          "color": "Negro",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-e184d82c-Negro-3XL"
-        }
-      ]
-    },
-    {
       "id": "e2f9007c",
       "model": "SHELL 25 EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14016,7 +12666,7 @@
       "id": "e3d613bb",
       "model": "PORTA TERMO",
       "price": 10500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -14070,7 +12720,7 @@
       "id": "e4acc668",
       "model": "MARINERO DE 25",
       "price": 3500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT06",
       "categoryName": "CINTURON DE NIÑA",
       "gender": "Infantil",
@@ -14115,52 +12765,10 @@
       ]
     },
     {
-      "id": "e4cf98df",
-      "model": "BUFANDA  PRINT",
-      "price": 13500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-e4cf98df-ANIMAL PRINT-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-e4cf98df-Negro-S/T"
-        }
-      ]
-    },
-    {
-      "id": "e6062080",
-      "model": "BUFANDA TEJIDA",
-      "price": 8500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "COMBINADA",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-e6062080-COMBINADA-S/T"
-        }
-      ]
-    },
-    {
       "id": "e627a11c",
       "model": "HERRADURA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14208,7 +12816,7 @@
       "id": "e6291975",
       "model": "GUCCI",
       "price": 3500,
-      "minor_surcharge": 2500,
+      "minor_surcharge": 3500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14400,7 +13008,7 @@
       "id": "e6d57e51",
       "model": "MARIPOSA PLATA VIEJA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14484,7 +13092,7 @@
       "id": "e6d9f5e3",
       "model": "CHAPON ROSA DE 30",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14568,7 +13176,7 @@
       "id": "e7e24dcb",
       "model": "DORADA DE 40",
       "price": 4000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14628,7 +13236,7 @@
       "id": "e7feb693",
       "model": "CHAPON ESPIRAL P.V 35",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14735,8 +13343,8 @@
     {
       "id": "e9a92a20",
       "model": "RECTANGULO EXTRA",
-      "price": 5500,
-      "minor_surcharge": 2000,
+      "price": 6000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14760,7 +13368,7 @@
       "id": "eb10c011",
       "model": "YERBERO/AZUCARERO",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -14796,7 +13404,7 @@
       "id": "eca1f682",
       "model": "CHAPON 3 CORA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14832,7 +13440,7 @@
       "id": "ecc5dd38",
       "model": "HERRADURA GAMUZA",
       "price": 5500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -14892,7 +13500,7 @@
       "id": "ee05493a",
       "model": "FAJA RECTA",
       "price": 10000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -14925,75 +13533,10 @@
       ]
     },
     {
-      "id": "ee79fef2",
-      "model": "HPP IMPORTADO",
-      "price": 7500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
-      "id": "eeb10781",
-      "model": "BUFANDA NUBE",
-      "price": 9500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Azul",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-Azul-S/T"
-        },
-        {
-          "color": "Gris",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-Gris-S/T"
-        },
-        {
-          "color": "LISO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-LISO-S/T"
-        },
-        {
-          "color": "Marron",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-Marron-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-VARIADO-S/T"
-        },
-        {
-          "color": "Verde",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-eeb10781-Verde-S/T"
-        }
-      ]
-    },
-    {
       "id": "ef4782fa",
       "model": "ROLITO NEGRO",
       "price": 3000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
       "gender": "Infantil",
@@ -15023,7 +13566,7 @@
       "id": "ef869817",
       "model": "MINI LISA",
       "price": 10500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -15131,7 +13674,7 @@
       "id": "f35b2432",
       "model": "RIÑO LOOPO",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -15263,7 +13806,7 @@
       "id": "f3674427",
       "model": "CHAPON CALADO 35 P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -15392,52 +13935,10 @@
       ]
     },
     {
-      "id": "f47cc43b",
-      "model": "CHAPON IMPORTADO",
-      "price": 7500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f47cc43b-Negro-S/T"
-        }
-      ]
-    },
-    {
-      "id": "f4cb2f13",
-      "model": "PAÑUELO 70X70",
-      "price": 5500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f4cb2f13-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f4cb2f13-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "f4f7a8aa",
       "model": "GOLPEADA O.V EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -15473,7 +13974,7 @@
       "id": "f579b950",
       "model": "BUEY GAMUZA EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -15509,10 +14010,10 @@
       "id": "f767cb9a",
       "model": "CLASICO NIÑO",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT05",
       "categoryName": "CINTURON DE NIÑO",
-      "gender": "Juvenil",
+      "gender": "Infantil",
       "store_id": "DSC-02",
       "variations": [
         {
@@ -15665,9 +14166,9 @@
       "id": "f876c40d",
       "model": "DIESEL",
       "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -15749,9 +14250,9 @@
       "id": "f9197df0",
       "model": "SHELL DE 25",
       "price": 4000,
-      "minor_surcharge": 2500,
-      "category_id": "350015",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -15830,40 +14331,10 @@
       ]
     },
     {
-      "id": "f95f4ad5",
-      "model": "BUFANDA FINA",
-      "price": 6000,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "LISO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f95f4ad5-LISO-S/T"
-        },
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f95f4ad5-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-f95f4ad5-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "fabe43bd",
       "model": "HP CUADRADA NIQUEL",
       "price": 4500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -15968,34 +14439,10 @@
       ]
     },
     {
-      "id": "fb495317",
-      "model": "PAÑUELO 30X30",
-      "price": 3500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Unisex",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-fb495317-Negro-S/T"
-        },
-        {
-          "color": "VARIADO",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-fb495317-VARIADO-S/T"
-        }
-      ]
-    },
-    {
       "id": "fb87af34",
       "model": "HPP DE 25",
       "price": 3000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT06",
       "categoryName": "CINTURON DE NIÑA",
       "gender": "Infantil",
@@ -16097,7 +14544,7 @@
       "id": "fd72d08b",
       "model": "CHAPON PATRIO O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16205,7 +14652,7 @@
       "id": "fecef077",
       "model": "MORRAL CHICO EST",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -16325,7 +14772,7 @@
       "id": "38832de6",
       "model": "CHAPON ESPIRAL GAMUZA EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16361,7 +14808,7 @@
       "id": "3d0e504d",
       "model": "FLOR PUNTEADA GAMUZA EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16427,7 +14874,7 @@
       "id": "4099c627",
       "model": "HPP GAMUZA",
       "price": 5000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16487,7 +14934,7 @@
       "id": "0512d922",
       "model": "TRENZADA O.V GAMUZA EXTRA",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16547,9 +14994,9 @@
       "id": "96d785c9",
       "model": "FLOR PUNTEADA EXTRA P.V",
       "price": 9000,
-      "minor_surcharge": 2000,
-      "category_id": "MUJE13",
-      "categoryName": "",
+      "minor_surcharge": 3000,
+      "category_id": "CINT03",
+      "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
       "store_id": "DSC-02",
       "variations": [
@@ -16583,7 +15030,7 @@
       "id": "28bec9f4",
       "model": "CHAPON SOL DE MAYO P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16643,7 +15090,7 @@
       "id": "eba2935a",
       "model": "CHAPON SOL DE MAYO O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16703,7 +15150,7 @@
       "id": "068edf0a",
       "model": "CHAPON MANDALA GAMUZA O.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16763,7 +15210,7 @@
       "id": "903adaa4",
       "model": "HEB PINTADA 50 EXTRA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16784,48 +15231,6 @@
       ]
     },
     {
-      "id": "d1f1f908",
-      "model": "MEDIA LUNA GAMUZA EXTRA",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Marron",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d1f1f908-Marron-2XL"
-        },
-        {
-          "color": "Marron",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d1f1f908-Marron-3XL"
-        }
-      ]
-    },
-    {
-      "id": "db3acf80",
-      "model": "CHAPON ESPEJO",
-      "price": 7000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-db3acf80-Negro-S/T"
-        }
-      ]
-    },
-    {
       "id": "85659fce",
       "model": "BORDADO",
       "price": 15000,
@@ -16840,7 +15245,7 @@
       "id": "a3015399",
       "model": "MEDIALUNA 40",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16924,7 +15329,7 @@
       "id": "9235c562",
       "model": "BUEY P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16960,7 +15365,7 @@
       "id": "d407d519",
       "model": "BUEY O.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -16996,7 +15401,7 @@
       "id": "2899eac2",
       "model": "CHAPON MANDALA P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17020,7 +15425,7 @@
       "id": "45575528",
       "model": "CHAPON PATRIO P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17044,7 +15449,7 @@
       "id": "347c7090",
       "model": "CHAPON ESPIRAL P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17068,7 +15473,7 @@
       "id": "0451251a",
       "model": "CHAPON FLOR PUNTEADA O.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17092,7 +15497,7 @@
       "id": "2cc15f84",
       "model": "CHAPON CALADO P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17116,7 +15521,7 @@
       "id": "0b45bc8a",
       "model": "CHAPON MANDALA GAMUZA NEGRO P.V",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17152,7 +15557,7 @@
       "id": "5e4b847c",
       "model": "CHAPON UNIVERSO P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17236,7 +15641,7 @@
       "id": "4bef334b",
       "model": "CHAPON UNIVERSO O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17320,7 +15725,7 @@
       "id": "8bded7f7",
       "model": "CHAPON TREBOL P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17404,7 +15809,7 @@
       "id": "9eac8426",
       "model": "CHAPON BURBUJA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17440,7 +15845,7 @@
       "id": "1f1c7e5c",
       "model": "CHAPON BURBUJA PLATA VIEJA",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17474,9 +15879,9 @@
     },
     {
       "id": "5e6d1a67",
-      "model": "FLOR PUNTEADA REDONDO PLATA VIEJA",
+      "model": "FLOR PUNTEADA REDONDO P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17487,7 +15892,7 @@
       "id": "c7ad2641",
       "model": "CHAPON ESCAMAS O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17523,7 +15928,7 @@
       "id": "a563dc83",
       "model": "CHAPON ESCAMAS P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17559,7 +15964,7 @@
       "id": "a65c87fe",
       "model": "PORTACELULAR",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Unisex",
@@ -17580,21 +15985,10 @@
       ]
     },
     {
-      "id": "c9517ff2",
-      "model": "HEB PINTADA 50",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "77f9e86b",
       "model": "HEB PINTADA DE 50",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17630,7 +16024,7 @@
       "id": "27ef9f05",
       "model": "SOL DE MAYO O.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17654,7 +16048,7 @@
       "id": "9fe210d2",
       "model": "SOL DE MAYO P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17678,7 +16072,7 @@
       "id": "9b6db466",
       "model": "CHAPON MANDALA O.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17713,7 +16107,7 @@
     {
       "id": "5ed94ee5",
       "model": "MEDIA TRENZA",
-      "price": 4000,
+      "price": 4500,
       "minor_surcharge": 2500,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
@@ -17750,7 +16144,7 @@
       "id": "e7df9bed",
       "model": "MEDIA TRENZA EXTRA",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17774,7 +16168,7 @@
       "id": "986a1e7e",
       "model": "BANDOLERA LUNA",
       "price": 13000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "MOCH08",
       "categoryName": "MOCHILAS",
       "gender": "Unisex",
@@ -17795,28 +16189,10 @@
       ]
     },
     {
-      "id": "d4795775",
-      "model": "ANIMAL PRINT TEJANA",
-      "price": 6500,
-      "minor_surcharge": 2000,
-      "category_id": "IMPO09",
-      "categoryName": "IMPORTADOS",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Marron",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-d4795775-Marron-S/T"
-        }
-      ]
-    },
-    {
       "id": "7942359e",
       "model": "RIÑONERA SILVI",
       "price": 15000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "RIÑO07",
       "categoryName": "RIÑONERA Y MORRAL",
       "gender": "Mujer",
@@ -17837,21 +16213,10 @@
       ]
     },
     {
-      "id": "2a13bca7",
-      "model": "RIÑONERA SILVI",
-      "price": 15000,
-      "minor_surcharge": 2000,
-      "category_id": "RIÑO07",
-      "categoryName": "RIÑONERA Y MORRAL",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "54b73de6",
       "model": "FAJA DIJE SOL EXTRA",
       "price": 9500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -17875,7 +16240,7 @@
       "id": "328e2dea",
       "model": "FAJA DIJE SOL",
       "price": 7500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "FAJA04",
       "categoryName": "FAJA DE MUJER",
       "gender": "Mujer",
@@ -17911,7 +16276,7 @@
       "id": "57672403",
       "model": "LABRADA CRUZ EXTRA",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17935,7 +16300,7 @@
       "id": "fe6d1892",
       "model": "OVALADA DOBLE",
       "price": 6000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -17956,70 +16321,10 @@
       ]
     },
     {
-      "id": "c84f28b7",
-      "model": "das",
-      "price": 1000,
-      "minor_surcharge": 1000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "XS",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Negro-XS"
-        },
-        {
-          "color": "Negro",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Negro-S"
-        },
-        {
-          "color": "Negro",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Negro-M"
-        },
-        {
-          "color": "Negro",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Negro-L"
-        },
-        {
-          "color": "Blanco",
-          "size": "XS",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Blanco-XS"
-        },
-        {
-          "color": "Blanco",
-          "size": "S",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Blanco-S"
-        },
-        {
-          "color": "Blanco",
-          "size": "M",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Blanco-M"
-        },
-        {
-          "color": "Blanco",
-          "size": "L",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-c84f28b7-Blanco-L"
-        }
-      ]
-    },
-    {
       "id": "824d13ca",
       "model": "LABRADA GAMUZA O.V EXTRA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18060,30 +16365,6 @@
           "size": "3XL",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-824d13ca-Beige-3XL"
-        }
-      ]
-    },
-    {
-      "id": "b8a796ef",
-      "model": "HPP PRINT EXTRA",
-      "price": 7000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "ANIMAL PRINT",
-          "size": "2XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b8a796ef-ANIMAL PRINT-2XL"
-        },
-        {
-          "color": "ANIMAL PRINT",
-          "size": "3XL",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-b8a796ef-ANIMAL PRINT-3XL"
         }
       ]
     },
@@ -18157,7 +16438,7 @@
       "id": "d525f7bc",
       "model": "CHAPON MANDALA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18217,7 +16498,7 @@
       "id": "03485dae",
       "model": "CHAPON MANDALA P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18277,7 +16558,7 @@
       "id": "033c3f69",
       "model": "CIRCULO REMACHE O.V",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18361,7 +16642,7 @@
       "id": "3c8ab569",
       "model": "TEJANA 40",
       "price": 6500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18445,7 +16726,7 @@
       "id": "7455a4f0",
       "model": "TEJANA 40 EXTRA",
       "price": 8500,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18490,34 +16771,10 @@
       ]
     },
     {
-      "id": "58cc5d9b",
-      "model": "HPP STRASS",
-      "price": 13000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": [
-        {
-          "color": "Negro",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-58cc5d9b-Negro-S/T"
-        },
-        {
-          "color": "Blanco",
-          "size": "S/T",
-          "store_id": "DSC-02",
-          "variation_id": "DSC-02-58cc5d9b-Blanco-S/T"
-        }
-      ]
-    },
-    {
       "id": "b2d8c96a",
       "model": "CHAPON MARGARITA P.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18577,7 +16834,7 @@
       "id": "cce181fd",
       "model": "CHAPON MARGARITA O.V",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18721,7 +16978,7 @@
       "id": "2ac21413",
       "model": "CHAPON UNIVERSO P.V EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18778,21 +17035,10 @@
       ]
     },
     {
-      "id": "661d93b7",
-      "model": "CADENA DIJE",
-      "price": 7000,
-      "minor_surcharge": 2000,
-      "category_id": "CINT03",
-      "categoryName": "CINTURON DE MUJER",
-      "gender": "Mujer",
-      "store_id": "DSC-02",
-      "variations": []
-    },
-    {
       "id": "c38b8292",
       "model": "YUTE DORADO",
       "price": 7000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -18876,7 +17122,7 @@
       "id": "e65ec729",
       "model": "CADENA DIJE EXTRA",
       "price": 9000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -19062,7 +17308,7 @@
       "id": "efbbb285",
       "model": "CALADO FLOR",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
@@ -19115,6 +17361,30 @@
           "size": "XL",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-efbbb285-Negro-XL"
+        },
+        {
+          "color": "Marron",
+          "size": "S",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-efbbb285-Marron-S"
+        },
+        {
+          "color": "Marron",
+          "size": "M",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-efbbb285-Marron-M"
+        },
+        {
+          "color": "Marron",
+          "size": "L",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-efbbb285-Marron-L"
+        },
+        {
+          "color": "Marron",
+          "size": "XL",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-efbbb285-Marron-XL"
         }
       ]
     },
@@ -19122,7 +17392,7 @@
       "id": "0adbc4b1",
       "model": "FLOR ESPIGA",
       "price": 8000,
-      "minor_surcharge": 2000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
