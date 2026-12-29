@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:34:27.504Z",
+  "generated_at": "2026-12-29T19:34:18.202Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -8717,6 +8717,150 @@
           "size": "95",
           "store_id": "DSC-02",
           "variation_id": "DSC-02-bff5ccb9-Negro-95"
+        },
+        {
+          "color": "Rojo",
+          "size": "85",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-85"
+        },
+        {
+          "color": "Rojo",
+          "size": "90",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-90"
+        },
+        {
+          "color": "Rojo",
+          "size": "95",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-95"
+        },
+        {
+          "color": "Rojo",
+          "size": "100",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-100"
+        },
+        {
+          "color": "Rojo",
+          "size": "105",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-105"
+        },
+        {
+          "color": "Rojo",
+          "size": "110",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-110"
+        },
+        {
+          "color": "Rojo",
+          "size": "115",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-115"
+        },
+        {
+          "color": "Rojo",
+          "size": "120",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Rojo-120"
+        },
+        {
+          "color": "Azul",
+          "size": "85",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-85"
+        },
+        {
+          "color": "Azul",
+          "size": "90",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-90"
+        },
+        {
+          "color": "Azul",
+          "size": "95",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-95"
+        },
+        {
+          "color": "Azul",
+          "size": "100",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-100"
+        },
+        {
+          "color": "Azul",
+          "size": "105",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-105"
+        },
+        {
+          "color": "Azul",
+          "size": "110",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-110"
+        },
+        {
+          "color": "Azul",
+          "size": "115",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-115"
+        },
+        {
+          "color": "Azul",
+          "size": "120",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Azul-120"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "85",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-85"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "90",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-90"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "95",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-95"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "100",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-100"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "105",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-105"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "110",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-110"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "115",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-115"
+        },
+        {
+          "color": "Amarillo mostaza",
+          "size": "120",
+          "store_id": "DSC-02",
+          "variation_id": "DSC-02-bff5ccb9-Amarillo mostaza-120"
         }
       ]
     },
