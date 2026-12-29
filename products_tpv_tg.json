@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:34:17.485Z",
+  "generated_at": "2026-12-29T15:34:27.504Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -1974,7 +1974,7 @@
     {
       "id": "1984a5b3",
       "model": "DOBLE CORAZON",
-      "price": 3000,
+      "price": 3500,
       "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
