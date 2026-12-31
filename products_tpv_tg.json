@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:34:17.643Z",
+  "generated_at": "2026-12-31T15:34:16.563Z",
   "stores": {
     "DSC-02": {
       "name": "TARTAGAL",
@@ -1867,7 +1867,7 @@
       "id": "18c92705",
       "model": "CLASICA OJALILLO",
       "price": 5000,
-      "minor_surcharge": 8000,
+      "minor_surcharge": 3000,
       "category_id": "CINT03",
       "categoryName": "CINTURON DE MUJER",
       "gender": "Mujer",
